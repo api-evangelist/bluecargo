@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BlueCargo is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- http://www.bluecargo.io/
+BlueCargo provides a freight audit platform for enterprise shippers, using data-driven analytics to identify billing errors and overcharges. Their service calculates the correct freight charges, helping companies reduce costs and improve financial accuracy. Backed by Y Combinator, BlueCargo aims to bring transparency to freight billing and streamline audit processes for large-scale logistics operations.
+
+**Areas:** Company · Freight · Audit · Logistics · SaaS
+
+## BlueCargo on APIs.io
+
+Everything profiled for BlueCargo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bluecargo/](https://apis.io/providers/bluecargo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [BlueCargo Bookings API](https://apis.io/apis/bluecargo/bluecargo-bookings-api/) — The bookings API from BlueCargo, for bookings.
+- [BlueCargo Carriers API](https://apis.io/apis/bluecargo/bluecargo-carriers-api/) — The carriers API from BlueCargo, for carriers.
+- [BlueCargo Shipments API](https://apis.io/apis/bluecargo/bluecargo-shipments-api/) — The shipments API from BlueCargo, for shipments.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [BlueCargo Agentic Access](https://apis.io/agentic-access/bluecargo/bluecargo-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BlueCargo API Rules](https://apis.io/rules/bluecargo/bluecargo-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BlueCargo Authentication](https://apis.io/security/bluecargo/bluecargo-authentication/)
+- [BlueCargo Domain Security](https://apis.io/security/bluecargo/bluecargo-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BlueCargo Plans Pricing](https://apis.io/plans/bluecargo/bluecargo-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](http://www.bluecargo.io/)
+- [Pricing](https://www.bluecargo.io/pricing)
+- [Sign up](https://www.bluecargo.io/sign-up)
+- [Terms of service](https://www.bluecargo.io/terms-and-conditions)
+- [Privacy policy](https://www.bluecargo.io/privacy-policy)
+- [GitHub](https://github.com/bluecargo)
+
+## API Evangelist rating
+
+**Kin Score 40.1** — developing · rubric 0.34.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 49.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 36.2 |
+
+**Agent readiness 31.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bluecargo/](https://apis.io/providers/bluecargo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BlueCargo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bluecargo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
